@@ -76,8 +76,8 @@ Las credenciales del reclutador de la demo se entregan aparte, no se publican en
 ### Levantar el proyecto
 
 ```bash
-git clone git@gitlab.avancode.yareytech.com:avancodechallange-2026/nexotech-17dd4586.git
-cd nexotech-17dd4586
+git clone https://github.com/printaniel/nexotech.git
+cd nexotech
 cp .env.example .env
 docker compose up --build
 ```
